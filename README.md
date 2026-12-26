@@ -8,6 +8,7 @@ I build websites, mobile apps and workflow automations for small businesses and 
 
 | Project | What to try | How it works |
 | --- | --- | --- |
+| [Lead routing demo](https://ms835857.github.io/my-portfolio/website-lead-automation.html#demo) | Replay a delivery and simulate a CRM outage. Watch which follow-up tasks get created. | [Preventing duplicate leads](https://ms835857.github.io/my-portfolio/website-lead-automation.html) |
 | [Facebook Page Bot](https://ms835857.github.io/my-portfolio/facebook-bot.html#example) | Approve a draft, switch Pages and check that the second draft is untouched. This in-development project uses a browser simulation for the public demo. | [Python and React approval workflow](https://ms835857.github.io/my-portfolio/facebook-automation.html) |
 | [Z-Tour](https://ms835857.github.io/z-tour/) | Filter destinations by budget and trip duration in a 3D graph. This university project uses example prices. | [Three.js, React and D3 filtering](https://ms835857.github.io/my-portfolio/z-tour-threejs.html) |
 
