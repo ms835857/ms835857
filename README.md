@@ -4,6 +4,8 @@ I build websites, mobile apps and workflow automations for small businesses and 
 
 [Portfolio](https://ms835857.github.io/my-portfolio/) · [Technical articles](https://dev.to/dev_handyman) · [Discuss a project](mailto:ms835857@gmail.com)
 
+To get started, send me a link or screenshot, tell me what should happen and share your deadline. I’ll suggest a first step and explain how we can test it together.
+
 ## Try my work
 
 | Project | What to try | How it works |
